@@ -47,7 +47,7 @@ def main() -> None:
 
     text_document = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>النص القابل للقراءة - متطوعين بلا حدود</title><style>
+<title>النص القابل للقراءة - متطوعون بلا حدود</title><style>
 body{{font-family:Tahoma,Arial,sans-serif;line-height:2;color:#321018;background:#fffaf1;margin:0;padding:20px}}
 section{{padding:16px 0;border-bottom:1px solid #eadcc8}}h2{{color:#7b1830;font-size:1rem}}
 p{{white-space:normal;font-size:1rem}}@media(prefers-reduced-motion:reduce){{*{{scroll-behavior:auto!important}}}}

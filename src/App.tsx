@@ -97,13 +97,13 @@ export default function App() {
     const rect = event.currentTarget.getBoundingClientRect(); go(start.x < rect.left + rect.width / 2 ? 1 : -1)
   }
 
-  const pageImage = (index: number, priority = false) => index < 0 ? null : <img src={pages[index].image} alt={`صفحة ${arabicNumber(index + 1)} من كتاب متطوعين بلا حدود`} draggable="false" loading={priority ? 'eager' : undefined} fetchPriority={priority ? 'high' : undefined} />
+  const pageImage = (index: number, priority = false) => index < 0 ? null : <img src={pages[index].image} alt={`صفحة ${arabicNumber(index + 1)} من كتاب متطوعون بلا حدود`} draggable="false" loading={priority ? 'eager' : undefined} fetchPriority={priority ? 'high' : undefined} />
 
   return <>
-    <header className="topbar"><div className="identity"><p className="occasion">الجمعية العُمانية للأشخاص ذوي الإعاقة - فرع ظفار</p><h1>متطوعين بلا حدود</h1><p className="date">مسيرة عطاء… وأثر مستدام</p></div></header>
+    <header className="topbar"><div className="identity"><p className="occasion">الجمعية العُمانية للأشخاص ذوي الإعاقة - فرع ظفار</p><h1>متطوعون بلا حدود</h1><p className="date">مسيرة عطاء… وأثر مستدام</p></div></header>
     <main className="reader">
       <div className="book-shell" ref={shellRef}>
-        <div className={`book${drag ? ` drag-${drag}` : ''}`} ref={bookRef} aria-live="polite" aria-busy={busy || undefined} aria-label={`كتاب متطوعين بلا حدود، الصفحة ${arabicNumber(position + 1)} من ${arabicNumber(PAGE_COUNT)}`} onPointerMove={movePointer} onPointerUp={endPointer} onPointerCancel={() => { dragRef.current = null; setDrag(null) }}>
+        <div className={`book${drag ? ` drag-${drag}` : ''}`} ref={bookRef} aria-live="polite" aria-busy={busy || undefined} aria-label={`كتاب متطوعون بلا حدود، الصفحة ${arabicNumber(position + 1)} من ${arabicNumber(PAGE_COUNT)}`} onPointerMove={movePointer} onPointerUp={endPointer} onPointerCancel={() => { dragRef.current = null; setDrag(null) }}>
           <div className={`page-slot left${spread.left < 0 ? ' empty' : ''}`} onPointerDown={(event) => startPointer(event, 'left')}>{pageImage(spread.left)}</div>
           <div className="spine" aria-hidden="true" />
           <div className={`page-slot right${spread.right < 0 ? ' empty' : ''}`} onPointerDown={(event) => startPointer(event, 'right')}>{pageImage(spread.right, true)}</div>
