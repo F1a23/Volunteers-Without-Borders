@@ -1,5 +1,5 @@
 export const PAGE_COUNT = 20
-const BOOK_VERSION = '2026-12-02-2'
+const BOOK_VERSION = '2026-12-03-2'
 
 export const pages = [
   ...Array.from({ length: 18 }, (_, index) => ({
